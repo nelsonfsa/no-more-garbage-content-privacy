@@ -68,7 +68,7 @@
   <body>
     <main>
       <h1>Privacy policy</h1>
-      <p class="date">No More Garbage Content, a browser extension. In effect from 27 December 2026.</p>
+      <p class="date">No More Garbage Content, a browser extension. In effect from 1 January 2027.</p>
 
       <p>
         The extension checks the posts you see on X (Twitter) and marks or hides the ones you don't want. Most of that
@@ -140,9 +140,13 @@
       </ul>
       <p>
         We use this to share results between copies of the extension, so a post one person's copy already checked is
-        marked for everyone. Others see only the combined result, never who sent it. The connection is encrypted and
-        passes through Tailscale, a network service that can see your internet (IP) address but not the content. Our
-        server uses your IP address to stop floods of requests, holds it in memory only and never saves it.
+        marked for everyone. Others see only the combined result, never who sent it. We use your internet (IP) address
+        to stop floods of requests, hold it in memory only and never save it.
+      </p>
+      <p>
+        The connection is encrypted. Our server runs at Cloudflare, a hosting company. Cloudflare stores the results for
+        us, and it sees your IP address when your copy connects. See
+        <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>.
       </p>
 
       <p><strong>X.</strong></p>
@@ -159,6 +163,7 @@
       <ul>
         <li>Results saying a post is fine: 30 days.</li>
         <li>Everything else your copy sent: until your copy hasn't connected for a year.</li>
+        <li>Backups can hold deleted results for up to 30 more days.</li>
       </ul>
       <p>
         We look at the results of a single copy only to investigate abuse, such as fake results. Otherwise we only use
